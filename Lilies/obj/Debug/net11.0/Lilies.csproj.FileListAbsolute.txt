@@ -1,0 +1,16 @@
+/Users/ariana/ClinicFlow/accessPT/Lilies/bin/Debug/net11.0/Lilies
+/Users/ariana/ClinicFlow/accessPT/Lilies/bin/Debug/net11.0/Lilies.deps.json
+/Users/ariana/ClinicFlow/accessPT/Lilies/bin/Debug/net11.0/Lilies.runtimeconfig.json
+/Users/ariana/ClinicFlow/accessPT/Lilies/bin/Debug/net11.0/Lilies.runtimeconfig.dev.json
+/Users/ariana/ClinicFlow/accessPT/Lilies/bin/Debug/net11.0/Lilies.dll
+/Users/ariana/ClinicFlow/accessPT/Lilies/bin/Debug/net11.0/Lilies.pdb
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.AssemblyInfoInputs.cache
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.AssemblyInfo.cs
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.csproj.CoreCompileInputs.cache
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.dll
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/refint/Lilies.dll
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.pdb
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.genruntimeconfig.cache
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/ref/Lilies.dll
+/Users/ariana/ClinicFlow/accessPT/Lilies/obj/Debug/net11.0/Lilies.csproj.Up2Date
