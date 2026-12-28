@@ -3,6 +3,7 @@ import streamlit.components.v1 as components
 import sqlite3
 import requests
 import time
+import access_auth
 import portal_data
 from Scarlet import ScarletBrain, clinic_now, clinic_today, empathy_prefix, read_day, read_time, read_duration
 from clinic_insights import build_insights, cancellation_rate, summarize_insights
