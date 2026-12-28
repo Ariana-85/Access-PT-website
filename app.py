@@ -3,6 +3,12 @@ import streamlit.components.v1 as components
 import sqlite3
 import requests
 import time
+import sys
+from pathlib import Path
+
+APP_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(APP_DIR))
+
 import access_auth
 import portal_data
 from Scarlet import ScarletBrain, clinic_now, clinic_today, empathy_prefix, read_day, read_time, read_duration
